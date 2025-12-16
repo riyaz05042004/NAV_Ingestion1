@@ -1,0 +1,8 @@
+com\example\navingestion\service\SqsListenerService$1.class
+com\example\navingestion\config\AwsConfig.class
+com\example\navingestion\entity\SafeStore.class
+com\example\navingestion\repository\OutboxRepository.class
+com\example\navingestion\entity\Outbox.class
+com\example\navingestion\service\SqsListenerService.class
+com\example\navingestion\NavIngestionApplication.class
+com\example\navingestion\repository\SafeStoreRepository.class

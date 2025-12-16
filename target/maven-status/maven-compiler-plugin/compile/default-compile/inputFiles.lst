@@ -1,0 +1,7 @@
+C:\Users\User1\Downloads\Clone\NavParse-MS\NAV_Ingestion\src\main\java\com\example\navingestion\entity\SafeStore.java
+C:\Users\User1\Downloads\Clone\NavParse-MS\NAV_Ingestion\src\main\java\com\example\navingestion\config\AwsConfig.java
+C:\Users\User1\Downloads\Clone\NavParse-MS\NAV_Ingestion\src\main\java\com\example\navingestion\repository\SafeStoreRepository.java
+C:\Users\User1\Downloads\Clone\NavParse-MS\NAV_Ingestion\src\main\java\com\example\navingestion\NavIngestionApplication.java
+C:\Users\User1\Downloads\Clone\NavParse-MS\NAV_Ingestion\src\main\java\com\example\navingestion\entity\Outbox.java
+C:\Users\User1\Downloads\Clone\NavParse-MS\NAV_Ingestion\src\main\java\com\example\navingestion\repository\OutboxRepository.java
+C:\Users\User1\Downloads\Clone\NavParse-MS\NAV_Ingestion\src\main\java\com\example\navingestion\service\SqsListenerService.java
